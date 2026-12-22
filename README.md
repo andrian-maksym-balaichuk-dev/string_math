@@ -55,3 +55,7 @@ For an existing CMake project, add this source directory with `add_subdirectory`
 - [Default math](include/string_math/builtin/default_math.hpp) supplies the built-in context.
 - [Static context](include/string_math/internal/context/static_context.hpp) holds the compile-time definitions.
 - [FixedVector](include/string_math/internal/support/fixed_vector.hpp) stores a bounded number of elements for constant evaluation.
+
+## Agent skills
+
+This repository uses [cpp-skills](https://github.com/andrian-maksym-balaichuk-dev/cpp-skills). Coding agents follow the rule in [AGENTS.md](AGENTS.md).
