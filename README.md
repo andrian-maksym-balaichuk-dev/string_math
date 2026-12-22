@@ -58,4 +58,4 @@ For an existing CMake project, add this source directory with `add_subdirectory`
 
 ## Agent skills
 
-This repository uses [cpp-skills](https://github.com/andrian-maksym-balaichuk-dev/cpp-skills). Coding agents follow the rule in [AGENTS.md](AGENTS.md).
+This repository uses [cpp-skills](https://github.com/andrian-maksym-balaichuk-dev/cpp-skills). Coding agents follow the rule in [CLAUDE.md](CLAUDE.md).
